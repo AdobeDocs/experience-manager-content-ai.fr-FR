@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: fb7ec4db1f4d90acc88b594de4c3e4ca720be2df
-workflow-type: ht
-source-wordcount: '1458'
+source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
+workflow-type: tm+mt
+source-wordcount: '1437'
 ht-degree: 100%
 ---
 
@@ -33,7 +33,7 @@ Pour les visiteurs et visiteuses, cela se traduit par une meilleure pertinence, 
 
 Pour y parvenir, vous devez prendre deux décisions : déterminer comment votre contenu est intégré dans l’IA dédiée au contenu et choisir le composant qui le présente aux visiteurs et visiteuses. Pour donner aux visiteurs et visiteuses des résultats pertinents et des réponses basées sur l’intention, connectez votre contenu, puis ajoutez un composant de recherche à une page.
 
-## Prérequis {#prerequisites}
+## Conditions préalables {#prerequisites}
 
 Avant de commencer, assurez-vous que les conditions suivantes sont remplies :
 
@@ -124,11 +124,8 @@ La recherche optimisée par l’IA dédiée au contenu d’AEM est un composant 
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->Les fonctionnalités de recherche générative sont achetées séparément via un SKU d’IA. Contactez votre représentant ou représentante du service commercial Adobe pour l’activer pour votre compte.
 
-### Prérequis {#gensearch-prerequisites}
+### Conditions préalables {#gensearch-prerequisites}
 
 * Composants principaux d’[!DNL AEM] installés dans votre projet.
 * Au moins une source de contenu déjà créée et au statut **Disponible**.
@@ -136,7 +133,7 @@ La recherche optimisée par l’IA dédiée au contenu d’AEM est un composant 
 
 Pour obtenir le guide de configuration complet, mise à disposition du composant pour les créateurs et créatrices, raccordement de sa bibliothèque cliente et configuration de la boîte de dialogue, consultez la [documentation sur les composants principaux](https://www.adobe.com/go/aem_cmp_library_fr).
 
-## Félicitations. {#congratulations}
+## Félicitations ! {#congratulations}
 
 Vous avez correctement configuré vos fonctionnalités de recherche sémantique et générative.
 
