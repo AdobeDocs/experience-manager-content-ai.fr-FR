@@ -18,7 +18,7 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1437'
 ht-degree: 100%
 ---
@@ -133,7 +133,7 @@ La recherche optimisée par l’IA dédiée au contenu d’AEM est un composant 
 
 Pour obtenir le guide de configuration complet, mise à disposition du composant pour les créateurs et créatrices, raccordement de sa bibliothèque cliente et configuration de la boîte de dialogue, consultez la [documentation sur les composants principaux](https://www.adobe.com/go/aem_cmp_library_fr).
 
-## Félicitations ! {#congratulations}
+## Félicitations. {#congratulations}
 
 Vous avez correctement configuré vos fonctionnalités de recherche sémantique et générative.
 
